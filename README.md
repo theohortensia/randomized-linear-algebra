@@ -16,6 +16,10 @@ using Pluto
 Pluto.run(notebook="randomized-linear-algebra.jl")
 ```
 
-Pluto installs the dependencies listed at the bottom of the notebook (Plots, StatsPlots, Distributions, Tensors, and others). The notebook loads an illustration from `fig/Randomized_scheme.png`, which is not included in this repository, so that one cell will fail until the image is added.
+Pluto installs the dependencies listed at the bottom of the notebook (Plots, StatsPlots, Distributions, Tensors, and others). The notebook loads its illustration from `fig/Randomized_scheme.png`, included in this repository.
 
 The written answers inside the notebook are in French.
+
+## Reference
+
+T. G. Kolda and B. W. Bader, [*Tensor Decompositions and Applications*](https://doi.org/10.1137/07070111X), SIAM Review, 51(3), 2009. Background reading on the CP and Tucker decompositions, which the tensor part of the project builds on.
